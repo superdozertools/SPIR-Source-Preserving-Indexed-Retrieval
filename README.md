@@ -4,375 +4,150 @@
 
 **Developed by Dominick Mendoza | SUPER DOZER AI TOOLS**
 
-![Version](https://img.shields.io/badge/Version-1.1.0-orange)
-![Availability](https://img.shields.io/badge/Availability-Free-green)
-![Platform](https://img.shields.io/badge/Platform-Independent-blue)
-![Format](https://img.shields.io/badge/Format-Markdown-lightgrey)
+![Version](https://img.shields.io/badge/Version-1.2.0-orange) ![Availability](https://img.shields.io/badge/Availability-Free-green) ![Platform](https://img.shields.io/badge/Platform-Independent-blue)
 
----
+## 🧠 What is SPIR?
 
-## 🧠 What Is SPIR?
+SPIR is a platform-independent knowledge infrastructure methodology for AI tools, plugins, custom assistants and agents that rely on textbooks, research papers, technical manuals, source code and other reference data to perform their functions.
 
-SPIR is a universal AI knowledge-library construction methodology designed to transform textbooks, research papers, scientific publications, technical documentation and source code into structured, intelligently indexed reference libraries.
+When an AI is given a large reference collection, it may summarize or select material prematurely, losing equations, definitions, experimental methods, supporting evidence and knowledge that could be essential to future tasks. SPIR instructs the AI to preserve original sources, retain complete accessible knowledge by default, create structured indexes and retrieve the relevant original passages when needed.
 
-Instead of asking artificial intelligence to summarize hundreds of documents and potentially lose valuable information, SPIR instructs AI to preserve original source materials, extract accessible content, construct organized indexes and retrieve specific information whenever it is needed.
+**The AI should be selective about what it retrieves, not arbitrarily selective about what knowledge it retains.**
 
-SPIR provides a foundation for building specialized AI assistants, custom GPTs, plugins, agents, scientific research environments and technical development systems.
+SPIR can be applied to a tool you are building from scratch, to a tool you already built, or to new materials you want to add. It governs the reference knowledge layer, not the specialized tool's independent logic. Its architecture was developed from the DOZER DSP Forensics Lab reference-library system.
 
-The objective is not to make artificial intelligence memorize every book.
+## 📥 Download — v1.2.0 Adaptive Knowledge Lifecycle Edition
 
-The objective is to give artificial intelligence reliable access to the knowledge contained within those books.
+### [⬇ Download the complete SPIR package](https://github.com/superdozertools/SPIR-Source-Preserving-Indexed-Retrieval/raw/refs/heads/main/downloads/SPIR_Universal_Builder_v1.2.0.zip)
 
----
+The link downloads `SPIR_Universal_Builder_v1.2.0.zip` directly. Version 1.2.0 is distributed from the versioned repository download; previous GitHub Releases remain available. Do not select GitHub's automatically generated source-code ZIP.
 
-## ⚙️ Why Was SPIR Created?
-
-Conventional AI knowledge libraries can suffer from several limitations:
-
-- Information lost through summarization.
-- Incomplete document extraction.
-- Unreliable source attribution.
-- Excessive context-window consumption.
-- Difficulty locating specific equations or technical details.
-- Unsupported conclusions and fabricated references.
-- Poor organization of large research collections.
-
-SPIR addresses these problems through structured source preservation, hierarchical indexing, provenance tracking and intelligent on-demand retrieval.
-
-The methodology was developed from the reference-library architecture used within the DOZER DSP Forensics Lab.
-
----
-
-## 🔬 Core Capabilities
-
-- Original source preservation.
-- SHA-256 source identification and integrity verification.
-- Structured document catalogs.
-- Hierarchical topic indexing.
-- Page-level and passage-level retrieval.
-- Mathematical equation indexing.
-- Scientific and technical cross-referencing.
-- Source-code and function indexing.
-- Optional SQLite full-text search.
-- Directly readable Markdown knowledge shards.
-- Evidence-based citation and provenance tracking.
-- Incremental knowledge-library expansion.
-- Retrieval qualification and integrity testing.
-- Platform-independent construction instructions.
-
----
-
-## 🏗️ How SPIR Works
-
-SPIR instructs AI to construct a layered knowledge architecture.
-
-    ORIGINAL SOURCE MATERIALS
-              |
-              V
-    SOURCE PRESERVATION & IDENTIFICATION
-              |
-              V
-    CONTENT EXTRACTION
-              |
-              V
-    STRUCTURED KNOWLEDGE INDEXING
-              |
-              V
-    RETRIEVABLE KNOWLEDGE LIBRARY
-              |
-              V
-    ON-DEMAND SOURCE RETRIEVAL
-              |
-              V
-    EVIDENCE-SUPPORTED AI REASONING
-
-Original source materials remain the governing reference.
-
-Indexes, extracted content, summaries and databases assist navigation and retrieval without replacing original source authority.
-
----
-
-## 📚 What Can You Build With SPIR?
-
-SPIR is not restricted to any particular scientific or professional discipline.
-
-Potential applications include:
-
-- Medical research assistants.
-- Psychology research libraries.
-- Engineering development assistants.
-- Audio engineering and DSP laboratories.
-- Electronics engineering reference systems.
-- Software development assistants.
-- Historical research collections.
-- Academic research assistants.
-- Legal reference libraries.
-- Technical troubleshooting systems.
-- Custom GPT knowledge libraries.
-- Specialized AI plugins and agents.
-- Personal educational assistants.
-
-### Practical Example
-
-Imagine creating an electronics engineering AI assistant using 30 textbooks, 100 research papers and several technical manuals.
-
-Rather than relying entirely on general AI knowledge or condensed summaries, SPIR directs the AI to construct an organized reference system through which it can locate relevant chapters, equations, technical definitions, experimental findings and source passages.
-
-The same methodology can be applied to virtually any research discipline.
-
----
-
-## 📥 Download SPIR
-
-**Current Version: 1.1.0 — Universal Builder Edition**
-
-### [⬇ DOWNLOAD COMPLETE SPIR PACKAGE](https://github.com/superdozertools/SPIR-Source-Preserving-Indexed-Retrieval/releases/download/v1.1.0/SPIR_Universal_Builder_v1.1.0.zip)
-
-The complete package contains everything required to instruct a capable AI environment to construct a SPIR reference library.
-
-### Individual Files
-
-| File | Description |
+| Individual file | Purpose |
 |---|---|
-| [SPIR_PROTOCOL.md](./SPIR_PROTOCOL.md) | Master technical construction specification |
-| [SPIR_USER_GUIDE.md](./SPIR_USER_GUIDE.md) | Detailed human-readable instructions |
-| [SPIR_UNIVERSAL_PROMPT.txt](./SPIR_UNIVERSAL_PROMPT.txt) | Universal copy-and-paste AI construction prompt |
+| [SPIR_PROTOCOL.md](./SPIR_PROTOCOL.md) | Complete AI construction specification |
+| [SPIR_USER_GUIDE.md](./SPIR_USER_GUIDE.md) | Human-readable instructions for all three workflows |
+| [SPIR_UNIVERSAL_PROMPT.txt](./SPIR_UNIVERSAL_PROMPT.txt) | One universal copy-and-paste AI assignment |
 
-[View All Releases](https://github.com/superdozertools/SPIR-Source-Preserving-Indexed-Retrieval/releases)
+[All releases and previous versions](https://github.com/superdozertools/SPIR-Source-Preserving-Indexed-Retrieval/releases)
 
----
+## 🚀 Getting started — all workflows
 
-## 🚀 How to Use SPIR
+1. Download SPIR and extract the ZIP. Upload the SPIR ZIP to your file-capable AI if it can open archives; otherwise upload `SPIR_PROTOCOL.md`.
+2. Open `SPIR_UNIVERSAL_PROMPT.txt`, copy the entire file and send it to your AI. This activates the protocol for all three workflows. No prompt editing is required.
+3. Tell the AI what you want to build, rebuild or expand. It should identify the workflow, examine existing assets if applicable and enter staging mode.
+4. Upload your authorized reference materials in batches. **Do not tell the AI to begin construction until all intended materials have been uploaded.** It should inventory each batch and hold construction.
+5. Use the appropriate final command below. The AI should construct the library, provide deployment instructions and report what was actually verified. Review its output before relying on it.
 
-No programming experience is required to begin.
+### 🔨 1 — BUILD a new AI tool
 
-### STEP 1 — Download SPIR
+Starting from scratch? Describe your tool and the knowledge it needs.
 
-Download the complete ZIP package and extract its contents to a folder on your computer.
+**Example:** “I want to build an electronics engineering AI using textbooks and research papers. Hold construction until all my files are uploaded.”
 
-### STEP 2 — Gather Your Reference Materials
+Upload your materials in batches. When ready, say:
 
-Collect the knowledge you want your AI to have access to.
+> That's everything. Build the plugin using SPIR.
 
-These materials may include:
+The AI builds the applicable source-preserving knowledge layer and integrates it with your intended tool. If native tool creation is unavailable, it should provide actual portable files and installation instructions rather than pretend it installed a plugin.
 
-- PDF textbooks.
-- EPUB books.
-- Scientific research papers.
-- Technical manuals.
-- Word documents.
-- Markdown documents.
-- Text files.
-- Source-code repositories.
-- Standards and specifications.
+### 🔄 2 — REBUILD an existing AI tool's knowledge library
 
-Only use materials you are authorized to store and process.
+Already have a plugin, assistant or agent? SPIR can improve its reference infrastructure without unnecessarily changing its functions.
 
-### STEP 3 — Open Your Preferred AI Platform
+**Example:** “I want to rebuild my existing tool's knowledge library using SPIR. First tell me what original sources were used so I can gather them again.”
 
-Open a new conversation, project, workspace or development environment within your preferred AI platform.
+The AI should inspect the existing tool and its construction records read-only, create a **Source Recovery Manifest**, identify confirmed and uncertain original sources, list missing materials and help you prepare them for rescanning. It must not pretend to recover sources that are no longer available. Reacquire and upload the original materials in batches. Tell it which sources should be retained in full or selectively included. If some originals are missing, approve a documented partial scope if appropriate.
 
-Use an environment that supports file analysis and, where needed, code execution, persistent storage or artifact creation.
+When ready, say:
 
-### STEP 4 — Upload the SPIR Protocol
+> Rebuild the knowledge library now using SPIR. Preserve my existing tool's functionality and keep a rollback copy.
 
-Upload the following file into your AI environment:
+Test the result before replacing the working tool.
 
-**SPIR_PROTOCOL.md**
+### ➕ 3 — EXPAND an existing AI tool
 
-This file establishes the governing methodology that the AI must follow when constructing your reference library.
+Want to add books, papers or other references without rebuilding everything? This works even if your existing tool did not originally use SPIR.
 
-### STEP 5 — Upload Your Reference Materials
+**Example:** “Add new reference material using SPIR, but preserve my existing tool and knowledge library.”
 
-Upload your textbooks, research papers, technical documentation and other reference materials.
+Upload new sources in batches. When ready, say:
 
-Large collections may need to be uploaded in batches, depending on your platform's limitations.
+> Add these materials now using SPIR.
 
-Keep backup copies of all original materials.
+The AI should add the new knowledge layer, reconcile duplicates and versions, update indexes and preserve existing valid content. Older unverified material is not silently promoted to verified source evidence or rebuilt without permission.
 
-### STEP 6 — Submit the Universal Prompt
+## 📂 Multiple uploads? SPIR holds construction
 
-Open:
+If your AI platform limits uploads, simply send several batches. After each batch, the AI should acknowledge the files, update its inventory and remain in STAGING. Tell it “I have more files; keep holding” when necessary. Saying “that's everything” alone permits a readiness check. Give an explicit build/rebuild/add instruction to authorize construction. Request a portable staging checkpoint if you need to continue in a different chat; original files must still be accessible.
 
-**SPIR_UNIVERSAL_PROMPT.txt**
+## 📚 Comprehensive knowledge, controlled selection
 
-Copy its entire contents and paste them into your AI conversation.
+Full accessible authorized content is the default. The AI must not remove information merely because it seems irrelevant today. You can choose a retention policy for individual materials:
 
-The universal prompt instructs your AI to apply the SPIR methodology to your supplied reference materials.
+| Mode | Description |
+|---|---|
+| FULL | Complete accessible source content, indexed and retrievable (default). |
+| SELECTIVE | Explicitly approved sections or files. |
+| DEPENDENCY_AWARE | Approved code selection with necessary supporting context and dependencies. |
+| REFERENCE_ONLY | Catalog and source locators, without claiming embedded content. |
+| ARCHIVE_ONLY | Original retained separately for potential later use. |
+| EXCLUDED | Documented authorized omission or required restriction. |
 
-### STEP 7 — Construct Your Reference Library
+For example, an audio engineering assistant might retain entire relevant textbooks and papers, while using only authorized audio-processing portions of a massive general-purpose code repository plus dependencies, tests, documentation and licenses. Original source custody, active inclusion and runtime access are recorded separately. Storage constraints are not permission to silently discard data.
 
-The AI should evaluate its available capabilities and construct the applicable components of the SPIR architecture.
+## ⚙️ How SPIR works
 
-Depending on the platform, this may include:
+```text
+AUTHORIZED ORIGINAL SOURCES
+          ↓
+PRESERVATION + SOURCE IDENTITY
+          ↓
+STAGING + APPROVED RETENTION SCOPE
+          ↓
+EXTRACTION + STRUCTURED INDEXING
+          ↓
+RETRIEVABLE ORIGINAL-TEXT LIBRARY
+          ↓
+ON-DEMAND SOURCE RETRIEVAL
+          ↓
+EVIDENCE-SUPPORTED AI FUNCTIONS
+```
 
-- Source catalogs.
-- Document inventories.
-- Page maps.
-- Topic indexes.
-- Extracted knowledge files.
-- Equation indexes.
-- Cross-reference maps.
-- Search databases.
-- Retrieval instructions.
-- Integrity manifests.
-- Qualification reports.
+SPIR specifies source hashes and provenance, topic indexes, exact page/section maps, original-text Markdown shards, equation/figure/table locators, code/path indices, cross-source relationships, optional full-text search, permanent manifests, coverage accounting and retrieval qualification. Summaries may assist navigation but never replace the underlying source. Original files remain authoritative for scans, diagrams and mathematical notation.
 
-If the AI lacks the tools necessary to construct certain components, it must identify those limitations rather than claim that construction was completed.
+## 🔬 Applications
 
-### STEP 8 — Integrate Your Knowledge Library
+SPIR is useful for specialized AI tools in scientific research, engineering, electronics, audio and DSP, software development, psychology, historical research, technical troubleshooting, academic study and other knowledge-intensive disciplines.
 
-Use the resulting library within your intended AI assistant, custom GPT, plugin, agent or research environment.
+## 🤖 Platform compatibility
 
-Follow the deployment instructions appropriate to your selected platform.
+Designed for adaptation to ChatGPT, Claude, Grok, Gemini, AI coding agents, local AI and other capable environments. Actual file, storage, search, execution and deployment features vary. SPIR does not install a native plugin by itself or train model weights. It can guide a capable AI to construct an embedded, external or portable knowledge system, or report what is blocked. Independent cross-platform deployment qualification is pending.
 
-The construction environment and the final receiving AI environment may be different systems.
+## 🛡️ Scientific and technical integrity
 
-### STEP 9 — Verify the Results
+Use only reference materials you are authorized to store and process. Never invent sources, citations, source content, historical use, measurements or test results. Check the validation report: source preservation, extraction, indexing and actual target-host retrieval are separate claims. SPIR does not guarantee error-free AI reasoning. It is designed to improve source access, completeness, traceability and evidence grounding.
 
-Test your completed knowledge library.
+## What's new in v1.2.0?
 
-Ask your AI to:
+- BUILD, REBUILD and EXPAND workflows.
+- Source recovery inventory for previously built tools.
+- Mandatory multi-batch upload staging and explicit construction gate.
+- Comprehensive default retention with user-authorized selection.
+- Dependency-aware inclusion for large code repositories.
+- Permanent source, selection and staging manifests.
+- Existing-tool regression checks and rollback requirements.
+- Updated single universal prompt and user guide.
 
-- Retrieve information from a specific textbook.
-- Identify the source of a technical claim.
-- Locate an equation and its original page.
-- Compare findings from different research papers.
-- Retrieve a specific technical definition.
-- Identify information that is missing or unavailable.
+Previous versions remain available under Releases.
 
-Require precise source references.
+## About SUPER DOZER AI TOOLS
 
-The AI should distinguish verified retrieval from unsupported inference.
+Independent development of free AI tools, scientific research methodologies and engineering intelligence systems.
 
-### STEP 10 — Expand Your Library
+**Better Tools. Smarter AI. Free for Everyone.**
 
-SPIR supports incremental expansion.
+🌐 [Website](https://superdozertools.github.io)  
+📘 [Facebook](https://www.facebook.com/dozerdidit)  
+📧 superdozeraitools@gmail.com
 
-When adding new reference materials, provide the existing SPIR library and instruct the AI to extend it additively.
-
-Existing source identities, references and valid indexes should remain preserved.
-
----
-
-## 🤖 Platform Compatibility
-
-SPIR is designed to be adapted to multiple AI ecosystems, including:
-
-- ChatGPT.
-- Custom GPTs.
-- Claude.
-- Grok.
-- Google Gemini.
-- AI coding agents.
-- Local large language models.
-- Custom AI applications.
-- Research and development environments.
-
-SPIR does not depend on a specific AI model or proprietary database.
-
-However, actual construction, storage, execution and deployment capabilities vary by platform.
-
-Independent cross-platform deployment qualification remains pending.
-
----
-
-## 🛡️ Scientific and Technical Integrity
-
-SPIR establishes important evidence-handling principles:
-
-- Never invent source material.
-- Never fabricate citations.
-- Never replace original sources with summaries.
-- Never claim successful extraction without evidence.
-- Never confuse theoretical knowledge with experimental results.
-- Never claim successful testing unless testing actually occurred.
-- Identify inaccessible or incomplete source content.
-- Preserve source versions and provenance.
-- Clearly distinguish facts, hypotheses and interpretations.
-
-Scanned documents, complex mathematical notation, diagrams and tables may require additional extraction or original-page inspection.
-
----
-
-## ❓ Frequently Asked Questions
-
-### Is SPIR free?
-
-Yes. SPIR is available as a free download.
-
-### Does SPIR include textbooks?
-
-No. Users supply their own authorized reference materials.
-
-### Is SPIR an application?
-
-SPIR is an AI construction methodology and instruction framework, not a standalone executable application.
-
-### Do I need to know how to program?
-
-Not necessarily. A capable AI environment can assist with construction. Advanced implementations may require additional tools or technical setup.
-
-### Does SPIR train an AI model?
-
-No. SPIR creates structured reference and retrieval systems. It does not require modification of an AI model's underlying weights.
-
-### Can I use SPIR to create my own specialized AI?
-
-Yes. This is one of its primary intended applications.
-
-### Can I add more books later?
-
-Yes. Incremental knowledge-library expansion is a core design principle.
-
-### Will SPIR work with every AI platform?
-
-SPIR is platform-independent by design, but implementation depends on the actual capabilities and limitations of the receiving platform.
-
-### Does SPIR eliminate AI hallucinations?
-
-No. SPIR is designed to improve source grounding, traceability and retrieval reliability. It does not guarantee error-free AI reasoning.
-
----
-
-## 👨‍💻 About SUPER DOZER AI TOOLS
-
-SUPER DOZER AI TOOLS is an independent AI research and development initiative focused on creating practical artificial intelligence frameworks, scientific research methodologies, engineering intelligence systems and specialized development tools.
-
-The objective is to make advanced AI methodologies accessible to researchers, developers, engineers, students and everyday users.
-
-### Better Tools. Smarter AI. Free for Everyone.
-
-🌐 Website:
-https://superdozertools.github.io
-
-📘 Facebook:
-https://www.facebook.com/dozerdidit
-
-📧 Contact:
-superdozeraitools@gmail.com
-
----
-
-## ⭐ Support This Project
-
-If you find SPIR useful:
-
-- Star this repository.
-- Share it with other AI users.
-- Report technical issues.
-- Suggest improvements.
-- Share your experiences building SPIR reference libraries.
-
-Your feedback can help guide future development.
-
----
-
-**SPIR — Source-Preserving Indexed Retrieval**
-
-**Developed by Dominick Mendoza**
-
-**SUPER DOZER AI TOOLS**
-
-Preserve the Knowledge. Index the Intelligence.
-Retrieve with Precision.
+If SPIR is useful, star the repository, share it, and report issues or suggestions. SPIR contains instructions, not third-party books or code collections. This free download does not imply a particular redistribution license.

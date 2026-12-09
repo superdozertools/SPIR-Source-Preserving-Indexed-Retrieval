@@ -1,84 +1,82 @@
-# SPIR — Universal Builder Edition
-## User guide | v1.1.0
+# SPIR — Source-Preserving Indexed Retrieval
+## Adaptive Knowledge Lifecycle Edition | v1.2.0 | User Guide
 
-SPIR (Source-Preserving Indexed Retrieval) is a platform-neutral method for building AI reference libraries from books, papers, manuals, standards, code and other authorized materials. It was generalized from the DOZER DSP Technical Reference Library. It is a construction specification, not an installable plugin, trained model or collection of books.
+SPIR is a free-to-download, platform-neutral methodology for AI tools that depend on reference data: books, papers, manuals, standards, source code and other authorized materials. It makes source knowledge more complete, organized and retrievable. It is not a trained model, native plugin installer, or collection of textbooks. It does not replace the specialized tool's own instructions or algorithms.
 
-## What you receive
+## Start here
 
-- `SPIR_PROTOCOL.md`: complete governing specification for the receiving AI.
-- `SPIR_UNIVERSAL_PROMPT.txt`: one copy-ready construction assignment.
-- `SPIR_USER_GUIDE.md`: this guide.
+1. Download and extract `SPIR_Universal_Builder_v1.2.0.zip`. Keep a separate backup of your original reference materials.
+2. Open a file-capable AI conversation, project, agent or coding environment. For an existing tool, use the workspace where the actual tool and its records are accessible, or provide an authorized export.
+3. Upload the SPIR ZIP if your AI can open it. Otherwise upload `SPIR_PROTOCOL.md` from the extracted ZIP. Open `SPIR_UNIVERSAL_PROMPT.txt`, copy its **entire** contents and send it as one message. This is the only activation prompt needed for all workflows.
+4. Describe what you want in ordinary language and use one of the workflows below. The AI must identify its actual capabilities and enter discovery/staging rather than immediately constructing a library.
+5. Upload your materials in as many batches as necessary. When you have uploaded everything, give the explicit build/rebuild/add instruction described below.
 
-You can share these instruction files as authorized by their owner. They contain no third-party reference corpus. The knowledge library you build from your own sources is a separate artifact, with its own copyright, privacy and access restrictions.
+## Workflow 1 — Improve an existing tool (REBUILD)
 
-## Quick start (no programming experience required)
+Use this when you already have an AI plugin, custom assistant, agent or application and want its reference knowledge rebuilt using SPIR.
 
-1. Choose the subject and intended use of your assistant. For example: an electronics research assistant, an academic literature reviewer, a DSP engineering assistant, or a history reference assistant.
-2. Gather the books, papers and other materials you are authorized to use with your chosen AI service. Keep a separate copy of the originals. Do not upload restricted or confidential materials to an unapproved service. If creating an archive, retain original filenames and folders.
-3. Open the AI environment you intend to use for construction. Use a project, agent, development workspace or other file-capable environment if available. Attach `SPIR_PROTOCOL.md` and the source materials. If there is an existing assistant or library, provide access to its actual instructions and assets, without replacing them.
-4. Open `SPIR_UNIVERSAL_PROMPT.txt`, copy the whole file, and send it as one message. You may tell the AI your subject and target host in ordinary language before sending the prompt, or let the AI infer the domain from your sources. The prompt does not require editing.
-5. The AI should produce actual reference-library files and a report identifying what it built and verified. If it can only provide instructions or a partial scaffold, use its handoff in a file-capable development environment. Do not assume a plan or a chat transcript constitutes a built library.
-6. Follow the generated `START_HERE.md` and deployment instructions. Install or import the generated assistant instructions and knowledge assets using the actual features of your chosen host. Keep the source vault accessible wherever authorized. If the AI gives you a portable archive, unpack it locally where required; do not assume a host can read the ZIP directly.
-7. Test the deployed assistant in a fresh session. Ask it for a known page, equation, definition or passage from a supplied source; compare its response to the original. Ask it for an item that does not exist and check that it reports the gap instead of inventing evidence. Try a question spanning two sources if available.
+1. Say: **“I want to rebuild the knowledge library of my existing tool using SPIR. Preserve its current functionality. First give me a list of every original source you can establish was used to build it.”**
+2. Provide access to its existing instructions, knowledge files, source code, previous builds and construction records where available. The AI should inspect these read-only and give you a **Source Recovery Manifest**: confirmed sources, possible but unverified sources, missing originals, versions/editions, existing summaries, and what to reacquire. Historical records may be incomplete; the list must identify uncertainty rather than invent sources.
+3. Gather original PDFs, books, papers, repositories and other files from that list. Upload them in batches. The AI should inventory them and hold construction. Tell it which sources must remain complete or which specific ones you want selectively included.
+4. If originals are missing, you may approve a partial rebuild; the AI must explain the gaps and preserve useful legacy content separately rather than erase it or claim it is the original.
+5. When staging is complete, say: **“Rebuild the knowledge library now using SPIR. Preserve the existing tool's functionality and keep a rollback copy.”**
+6. Review the new library, recovery/coverage report, comparison with the old version and deployment instructions. Test the rebuilt tool before replacing your working version.
 
-## Platform choice
+## Workflow 2 — Build a new tool (BUILD)
 
-The protocol is not tied to an AI vendor or a particular product feature. The following are possible deployment patterns, not verified compatibility claims or current feature guarantees.
+Use this when you are starting from scratch.
 
-| Environment | How to apply SPIR |
+1. Activate SPIR as described above. Describe the tool you want, for example: **“I want to build an electronics engineering AI that uses textbooks and technical papers. Hold construction until I finish uploading all reference material.”**
+2. Upload the PDFs, EPUBs, research papers, source-code archives, manuals, datasets or other authorized references. Upload multiple batches if the platform limits file count or size.
+3. After each batch the AI should give a short inventory receipt and remain in staging. You can say **“I have more files; keep holding.”** No indexing or final tool construction should start yet.
+4. Tell the AI any retention preferences. Full accessible content is the default. You may request a specific code repository be dependency-aware or a particular book be kept in full. The AI may propose alternatives but cannot silently discard knowledge.
+5. Once all intended files are uploaded, say **“That's everything. Build the plugin using SPIR.”** This explicitly authorizes construction, provided no upload hold or material blocker remains. Saying only “that's everything” triggers readiness checking, not construction.
+6. The AI should create the knowledge library and integration assets, then perform applicable tests. If you also asked for a complete tool, it should build the authorized domain functions where feasible, independently of the SPIR knowledge layer. If your platform cannot create/install native plugins, it should deliver a portable package and exact supported installation instructions instead.
+
+## Workflow 3 — Add knowledge to an existing tool (EXPAND)
+
+Use this to add new material to any existing tool, even one that was not originally built using SPIR.
+
+1. Activate SPIR and say **“I want to add new reference material to my existing tool using SPIR. Do not rebuild or remove the existing knowledge.”**
+2. Provide access to the existing library and instructions; upload the new sources in batches. The AI inventories them, identifies duplicate files, alternate editions, overlap and conflicts, and holds construction.
+3. When finished, say **“Add these materials now using SPIR.”**
+4. The AI should add the new source-preserving library layer, update relevant indexes and preserve previous source IDs and accepted functions. Legacy content without verified originals must remain labeled as such; migration requires separate authorization.
+5. Verify retrieval of new and existing references, retain a backup and review the updated source manifest.
+
+## Upload limits and resuming later
+
+Do not upload a portion of your books and let the AI start prematurely. The universal prompt establishes STAGING. Ask for a downloadable `STAGING_MANIFEST.json` checkpoint if your uploads span multiple chats or workspaces. Save it and your original files. In a new session, attach SPIR, the checkpoint and any sources the AI can no longer access. A manifest alone does not restore file access. ZIP archives may help organize material, but not every AI can unpack them. Use extracted files, persistent authorized storage or a suitable local construction environment when necessary. Never upload confidential or restricted sources to an unapproved service.
+
+## What gets kept?
+
+| Mode | Meaning |
 |---|---|
-| ChatGPT | Use an available file-capable project, assistant builder, plugin development environment or coding workspace. If the target accepts knowledge files, install the generated indices and permitted shards there; otherwise use a supported retrieval adapter or portable library. |
-| Claude | Use an available project, artifact/development environment or supported external retrieval integration. Import the role and knowledge assets according to the actual limits of the selected environment. |
-| Grok / Gemini / other hosted AI | Use whichever file, project, assistant or developer interfaces are available. If persistent exact-source access is missing, construct or host the library elsewhere and connect it only via a supported interface. |
-| Local AI / coding agent | Build the portable filesystem library, optional SQLite full-text index and a retrieval adapter. Give the assistant access to the real files and retrieval operations; test from a clean context. |
+| FULL (default) | Keep and index all accessible authorized source content. |
+| SELECTIVE | Include explicitly approved sections or files with surrounding context. |
+| DEPENDENCY_AWARE | Include approved code and related dependencies, documentation and tests; retain original provenance. |
+| REFERENCE_ONLY | Catalog the source and its location without claiming embedded content. |
+| ARCHIVE_ONLY | Keep original material in authorized reserve storage, not the active index. |
+| EXCLUDED | Omit from active use under documented approval or mandatory restrictions. |
 
-The builder must discover current capabilities and produce concrete instructions for the chosen target. A subscription, uploaded file, prompt or connector name alone does not prove the system can access its knowledge persistently. If a target cannot support a native plugin, use a portable library, an existing project feature or a supported external retrieval integration instead.
+SPIR is selective about retrieval, not arbitrary about retention. A book's seemingly unrelated chapters can become valuable later. Large codebases can be scoped with your approval, but selection must be justified and dependency-aware. Original sources should remain in authorized storage, and every gap or exclusion must be documented. Summaries can supplement navigation, never replace original content.
 
-## What the resulting library should look like
+## What you should receive
 
-```text
-MY_REFERENCE_LIBRARY/
-  START_HERE.md
-  ASSISTANT_INSTRUCTIONS.md
-  HOST_CAPABILITY_REPORT.md
-  DEPLOYMENT_MANIFEST.json
-  CATALOG.md
-  TOPIC_INDEX.md
-  SOURCE_MANIFEST.json
-  SOURCE_VAULT/          # or verified private custody pointers
-  page_maps/
-  reference_pages/
-  equation_maps/        # when applicable
-  FIGURE_TABLE_INDEX.md # when applicable
-  CROSS_REFERENCE_INDEX.md
-  index/                # optional database and retriever
-  EXTRACTION_COVERAGE.json
-  LIMITATIONS.md
-  VALIDATION_REPORT.md
-  MANIFEST.sha256
-```
+The AI should produce actual artifacts rather than a description of what it might build: source catalog and permanent source manifest, staging/selection records, original-text shards, topic/page/section indexes, applicable equation/code/figure maps, provenance, coverage and limitations, retrieval instructions, integration/deployment manifest, validation report and change history. A rebuild also requires a source recovery list, baseline comparison and rollback instructions. An optional SQLite/full-text search companion can improve search, but direct source retrieval must not depend solely on it. The source vault may be separate from the active tool, with verified authorized access. Use the generated `START_HERE.md` to install the resulting library.
 
-Names may vary with the implementation; their functions must remain. The complete protocol specifies additional files and gates. In operation the assistant consults topic and source maps, finds the exact source page/passage, reads it, checks context, then answers with citations. It does not need to load an entire textbook into its context window. Original files remain the authority for figures, equations, scans and extraction defects.
+## Does this work with my platform?
 
-## How to know whether it worked
+SPIR is designed for adaptation to ChatGPT, Claude, Grok, Gemini, local AI and other capable environments. Actual file limits, archive access, persistent storage, custom assistant creation, exact retrieval and deployment features differ. Your construction environment may be different from the tool's runtime environment. The AI should test actual capabilities and select an embedded, external, portable or partial profile. No cross-platform deployment certification is implied. SPIR does not give a platform capabilities it lacks.
 
-Check the generated validation report, not just the assistant's confidence. PASS means an actual test met its criteria; LIMITED means evidence is insufficient; FAILED means a test showed a violation; NOT RUN means it was not performed; N/A means an optional criterion does not apply for a documented reason. File creation and live target-host qualification are separate. Do not share or advertise a library as fully verified when its source custody, coverage or retrieval gates are limited.
+## Verify the result
 
-For ongoing use, ask questions such as: “Using my reference library, find the original definition of [term], cite the source and page, and compare it with another source if one exists.” To add materials, supply the existing library and the new sources, and reuse the same construction prompt; it requires additive updates. Keep release manifests and backups. Do not delete originals simply because extracted text has been indexed.
+In a fresh target session, ask the tool to retrieve a known definition, page, equation or code line and compare it with the original. Ask for a less obvious section to test completeness, and a nonexistent source to test honest gap handling. For existing tools, repeat previous known-good tasks and check that they still work. Verify the source manifest, exclusions and coverage, and keep originals. PASS requires executed evidence; LIMITED means insufficient evidence; FAILED means a demonstrated violation; NOT RUN means no test occurred. Local file generation is not proof of deployed retrieval. Scans, images, complex equations and tables may require original-page verification.
 
-## Common failure cases
+## Release information
 
-- **Only a summary was produced:** instruct the builder to use the complete protocol and construct original-text shards plus locators. Summaries are supplemental only.
-- **The AI cannot open files or archives:** provide readable materials or move construction to a supported file-capable environment.
-- **The source contains scans or malformed equations:** retain original pages, record extraction gaps and qualify visual/OCR retrieval; do not treat guessed text as original evidence.
-- **The assistant cites a book but cannot show its passage:** hosted retrieval is LIMITED or FAILED depending on the test evidence. Fix the access path or use a portable/external retrieval profile.
-- **The platform cannot fit the entire collection:** partition authorized content, retain compact maps, and use a supported external store or portable handoff. Do not quietly discard material.
-- **The platform has no native plugin builder:** use its supported assistant/project features or a local/external retrieval integration. SPIR does not add native platform functionality by itself.
+v1.2.0 adds new-build, existing-tool rebuild and incremental expansion workflows, mandatory staged uploads and explicit construction authorization, historical source recovery, controlled retention modes, dependency-aware code selection, and lifecycle/rollback evidence. It retains the source-grounded architecture derived from the DOZER DSP Technical Reference Library. This is an instruction kit, not a completed or independently qualified cross-platform reference library. Users supply their own authorized source material. No programming experience is required to begin; advanced deployment can require technical assistance.
 
-## Universal construction prompt
+**SUPER DOZER AI TOOLS — Better Tools. Smarter AI. Free for Everyone.**
 
-Copy the entire companion `SPIR_UNIVERSAL_PROMPT.txt` after attaching the specification and sources. It is the single consolidated assignment; no additional prompt fragments are required.
-
-## Release note
-
-Version 1.1.0 expands the v1.0.0 SPIR method into a public-facing, platform-neutral construction and deployment specification. The source-preservation and indexing architecture is based on documented DOZER DSP library behavior. This instruction kit does not include a newly constructed reference corpus, platform adapter or executed qualification results for ChatGPT, Claude, Grok or other hosts. Each resulting library must be qualified in its actual environment.
+Website: https://superdozertools.github.io  
+Contact: superdozeraitools@gmail.com
